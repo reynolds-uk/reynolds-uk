@@ -6,7 +6,7 @@ Most of what's here comes from one question: how do you get the good out of AI a
 
 | Project | What it's for | Where it is |
 | --- | --- | --- |
-| [How I run it](https://github.com/reynolds-uk/ai-playbook) | AI gave you some hours back. What did you do with them? Software that follows the hours, and twelve tools for deciding where AI goes. | Try it: `npx github:reynolds-uk/ai-playbook demo` |
+| [How I run it](https://github.com/reynolds-uk/ai-playbook) | AI gave you some hours back. What did you do with them? Software that follows the hours, and twelve tools for deciding where AI goes. | Try it: `npx follow-the-hours demo` |
 | [ValidationRoom](https://github.com/reynolds-uk/validationroom) | Shows who can reach what in an app built with AI, and tells you when a change opens something up. | Live and free to use |
 | [Routes](https://github.com/reynolds-uk/routes) | Tells you which AI your software may use, on the plans you already pay for. | Ready to try at [routes.sh](https://routes.sh) |
 | [AGNTI](https://github.com/reynolds-uk/AGNTI) | A self-hosted app for people who run several projects, to keep their own record and set what agents may do. | In development, nothing to install yet |
