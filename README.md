@@ -1,8 +1,8 @@
 # David Reynolds
 
-I'm Chief Product Officer at [proSapient](https://www.prosapient.com/). I've spent about twenty years leading digital and product work in businesses, and before that I was a software developer.
+I've spent about twenty years leading digital and product work in businesses, and before that I was a software developer. I'm building again now, with coding agents.
 
-I still build in my own time, now with coding agents. Most of what's here comes from one question: how do you get the good out of AI and still know what it did?
+Most of what's here comes from one question: how do you get the good out of AI and still know what it did?
 
 ### For running a business
 
