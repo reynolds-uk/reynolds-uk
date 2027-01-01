@@ -11,6 +11,6 @@ Most of what's here comes from one question: how do you get the good out of AI a
 | [Routes](https://github.com/reynolds-uk/routes) | Tells you which AI your software may use, on the plans you already pay for. | Ready to try at [routes.sh](https://routes.sh) |
 | [AGNTI](https://github.com/reynolds-uk/AGNTI) | A self-hosted app for people who run several projects, to keep their own record and set what agents may do. | In development, nothing to install yet |
 
-I write about AI in real businesses at [ai.valuecreator.io](https://ai.valuecreator.io). There's more about me at [valuecreator.io](https://www.valuecreator.io), and I'm on [LinkedIn](https://www.linkedin.com/in/davidreynolds).
+What I've learned about AI in real businesses is at [ai.valuecreator.io](https://ai.valuecreator.io). There's more about me at [valuecreator.io](https://www.valuecreator.io), and I'm on [LinkedIn](https://www.linkedin.com/in/davidreynolds).
 
 If you try any of these and get stuck, open an issue on that project.
